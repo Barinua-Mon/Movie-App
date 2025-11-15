@@ -222,7 +222,7 @@ function MovieDetails({ selectedId, onClosetMovie, onAddWatched, watched }) {
   useEffect(function () {
     async function getMovieDetails() {
       setIsLoading(true)
-      const res = await fetch(`http://www.omdbapi.com/?apikey=${KEY}&i=${selectedId}`)
+      const res = await fetch(`https://www.omdbapi.com/?apikey=${KEY}&i=${selectedId}`)
 
       if (!res.ok) throw new Error("couldnt get details")
 
